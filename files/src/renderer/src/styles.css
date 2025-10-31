@@ -1,0 +1,5 @@
+body { font-family: Inter, Arial, sans-serif; }
+.sidebar { width: 300px; border-right: 1px solid #e6e6e6; padding: 12px; box-sizing: border-box; }
+.editor-area { flex: 1; display: flex; height: 100%; }
+.note-list a { display: block; color: #111; text-decoration: none; padding: 6px 0; }
+.topbar { padding: 8px; border-bottom: 1px solid #eee; display:flex; gap:8px; align-items:center; }

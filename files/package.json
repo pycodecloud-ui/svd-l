@@ -1,0 +1,35 @@
+{
+  "name": "mixnote-full",
+  "version": "0.2.0",
+  "description": "MixNote — Obsidian-like note editor (Electron + React + TS) with Monaco + E2EE MVP",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "concurrently \"npm:dev:electron\" \"npm:dev:renderer\"",
+    "dev:electron": "wait-on tcp:5173 && electron .",
+    "dev:renderer": "cd src/renderer && npm run dev",
+    "build": "tsc -p . && cd src/renderer && npm run build && npm run pack-electron",
+    "pack-electron": "echo \"Packaging step placeholder: configure electron-builder\"",
+    "lint": "eslint . --ext .ts,.tsx",
+    "test": "echo \"No tests yet\""
+  },
+  "author": "mixnote",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0",
+    "electron": "^26.0.0",
+    "wait-on": "^7.0.1",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "chokidar": "^3.5.3",
+    "cytoscape": "^3.24.0",
+    "fs-extra": "^11.1.1",
+    "gray-matter": "^4.0.3",
+    "marked": "^5.0.2",
+    "simple-git": "^3.17.0",
+    "uuid": "^9.0.0",
+    "fuse.js": "^6.6.2",
+    "libsodium-wrappers": "^0.7.11",
+    "monaco-editor": "^0.38.1"
+  }
+}
